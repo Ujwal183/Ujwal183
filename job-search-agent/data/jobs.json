@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:12:32+00:00",
+  "generated_at": "2026-11-29T12:25:57+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -92,7 +92,7 @@
       "company": "Ema",
       "provider": "Ashby",
       "status": "ok",
-      "jobs_seen": 39,
+      "jobs_seen": 38,
       "matches": 0,
       "message": ""
     },
