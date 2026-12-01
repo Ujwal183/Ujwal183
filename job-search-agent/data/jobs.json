@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:16:31+00:00",
+  "generated_at": "2026-12-01T21:52:32+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -60,7 +60,7 @@
       "company": "Lingaro",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 74,
+      "jobs_seen": 76,
       "matches": 1,
       "message": ""
     },
@@ -76,7 +76,7 @@
       "company": "Everbridge",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 24,
+      "jobs_seen": 25,
       "matches": 0,
       "message": ""
     },
@@ -92,7 +92,7 @@
       "company": "Ema",
       "provider": "Ashby",
       "status": "ok",
-      "jobs_seen": 38,
+      "jobs_seen": 39,
       "matches": 0,
       "message": ""
     },
@@ -100,7 +100,7 @@
       "company": "Yobi",
       "provider": "Ashby",
       "status": "ok",
-      "jobs_seen": 5,
+      "jobs_seen": 6,
       "matches": 0,
       "message": ""
     }
