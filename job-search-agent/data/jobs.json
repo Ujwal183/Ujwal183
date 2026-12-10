@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:14:27+00:00",
+  "generated_at": "2026-12-10T18:47:23+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -60,7 +60,7 @@
       "company": "Lingaro",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 73,
+      "jobs_seen": 77,
       "matches": 1,
       "message": ""
     },
