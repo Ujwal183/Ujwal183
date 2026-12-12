@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:59:49+00:00",
+  "generated_at": "2026-12-12T18:48:49+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -44,7 +44,7 @@
       "company": "Hevo Data",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 40,
+      "jobs_seen": 41,
       "matches": 3,
       "message": ""
     },
@@ -60,7 +60,7 @@
       "company": "Lingaro",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 77,
+      "jobs_seen": 72,
       "matches": 1,
       "message": ""
     },
@@ -100,7 +100,7 @@
       "company": "Yobi",
       "provider": "Ashby",
       "status": "ok",
-      "jobs_seen": 7,
+      "jobs_seen": 6,
       "matches": 0,
       "message": ""
     }
