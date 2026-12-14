@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:18:03+00:00",
+  "generated_at": "2026-12-14T19:56:02+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -76,7 +76,7 @@
       "company": "Everbridge",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 21,
+      "jobs_seen": 23,
       "matches": 0,
       "message": ""
     },
@@ -84,7 +84,7 @@
       "company": "FirstWork",
       "provider": "Ashby",
       "status": "ok",
-      "jobs_seen": 17,
+      "jobs_seen": 16,
       "matches": 0,
       "message": ""
     },
