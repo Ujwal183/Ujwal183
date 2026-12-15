@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:56:02+00:00",
+  "generated_at": "2026-12-15T23:42:40+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -60,7 +60,7 @@
       "company": "Lingaro",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 72,
+      "jobs_seen": 73,
       "matches": 1,
       "message": ""
     },
@@ -68,7 +68,7 @@
       "company": "Trackmind",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 8,
+      "jobs_seen": 9,
       "matches": 2,
       "message": ""
     },
@@ -76,7 +76,7 @@
       "company": "Everbridge",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 23,
+      "jobs_seen": 20,
       "matches": 0,
       "message": ""
     },
@@ -92,7 +92,7 @@
       "company": "Ema",
       "provider": "Ashby",
       "status": "ok",
-      "jobs_seen": 42,
+      "jobs_seen": 41,
       "matches": 0,
       "message": ""
     },
