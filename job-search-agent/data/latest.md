@@ -1,8 +1,8 @@
 # Job Scout — Daily Job Digest
 
-Last scan: 2026-12-17T10:23:53+00:00
+Last scan: 2026-12-18T09:58:18+00:00
 
-Relevant postings found: 7
+Relevant postings found: 6
 
 > Only published public career-board feeds are used. Verify eligibility and application status on the employer-hosted posting. Salary/deadline fields are not guessed.
 
@@ -30,18 +30,7 @@ Relevant postings found: 7
 - Official job: https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe/apply
 - Employer career board: https://jobs.lever.co/hevodata
 
-### 3. Associate Software Development Engineer (SDE) Intern — Hevo Data
-
-- Match score: 82%
-- Location: Bangalore, India
-- Experience signal: Possible early-career fit based on wording; confirm degree, graduation year and experience requirements.
-- Salary / CTC: Not disclosed
-- Deadline: Not disclosed
-- Skills found: Java, Python, REST APIs
-- Official job: https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a/apply
-- Employer career board: https://jobs.lever.co/hevodata
-
-### 4. QA Automation Engineer — Trackmind
+### 3. QA Automation Engineer — Trackmind
 
 - Match score: 74%
 - Location: Hyderabad
@@ -52,7 +41,7 @@ Relevant postings found: 7
 - Official job: https://jobs.lever.co/trackmind/ec14b2d1-13e6-4fc4-8f20-45e84b572fe5/apply
 - Employer career board: https://jobs.lever.co/trackmind
 
-### 5. SDE I — Hevo Data
+### 4. SDE I — Hevo Data
 
 - Match score: 72%
 - Location: Bangalore, India
@@ -63,7 +52,7 @@ Relevant postings found: 7
 - Official job: https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a/apply
 - Employer career board: https://jobs.lever.co/hevodata
 
-### 6. Jr. QA Automation (API) - Bangalore, India — Zimperium
+### 5. Jr. QA Automation (API) - Bangalore, India — Zimperium
 
 - Match score: 68%
 - Location: Bangalore, India
@@ -74,7 +63,7 @@ Relevant postings found: 7
 - Official job: https://jobs.lever.co/zimperium/aa5febcf-51f0-40c2-81e3-a86ab39fef82/apply
 - Employer career board: https://jobs.lever.co/zimperium
 
-### 7. Java Developer — Lingaro
+### 6. Java Developer — Lingaro
 
 - Match score: 62%
 - Location: India

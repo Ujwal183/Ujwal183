@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:23:53+00:00",
+  "generated_at": "2026-12-18T09:58:18+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -45,7 +45,7 @@
       "provider": "Lever",
       "status": "ok",
       "jobs_seen": 39,
-      "matches": 3,
+      "matches": 2,
       "message": ""
     },
     {
@@ -180,46 +180,6 @@
       "early_career_signal": true,
       "seniority_flag": false,
       "role_hits": [
-        "sde"
-      ],
-      "url_domain_verified": true,
-      "source_company": "Hevo Data",
-      "fit_summary": "Rule-based match using role, skills, early-career wording, and location signals."
-    },
-    {
-      "company": "Hevo Data",
-      "title": "Associate Software Development Engineer (SDE) Intern",
-      "location": "Bangalore, India",
-      "description": "What you’ll own as Associate SDE at Hevo: . Implement SaaS connectors for assigned applications, learning application specific nuances like basic auth and data extraction. . Assist in building simple REST API components, focusing on clean implementation and testing. . Debug and optimize code for data pipeline efficiency under mentorship. . Contribute to feature breakdown, coding, and documentation for smaller tasks. . Apply logical thinking to solve integration issues and improve component quality. .Build internal tools with AI for business teams to run their functions What you’ll bring to the table: . Basic object-oriented programming skills and familiarity with design principles. . Exposure to data pipelines or APIs; eagerness to learn concurrency and performance basics. . Foundational knowledge of REST APIs (e.g., making calls, handling JSON) – no deep expertise needed. . Proficiency in Java/TypeScript/Python, good problem-solving with data structures and algorithms. . Strong analytical and logical thinking for real-world challenges. Candidate Persona: . Freshers with experience in software development, ideally with internships in integrations or data tools. . B Tech in Computer Science or equivalent from a reputed college.",
-      "apply_url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a/apply",
-      "job_url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-      "careers_url": "https://jobs.lever.co/hevodata",
-      "published_at": "2026-09-21T08:05:56.138000+00:00",
-      "employment_type": "Internship",
-      "provider": "Lever",
-      "source_status": "Official public job-postings API",
-      "salary": "Not disclosed",
-      "deadline": "Not disclosed",
-      "is_remote": false,
-      "match_score": 82,
-      "skills_matched": [
-        "Java",
-        "Python",
-        "REST APIs"
-      ],
-      "match_reasons": [
-        "Role aligns with target software/data/AI work",
-        "Skills found: Java, Python, REST APIs",
-        "Entry-level / graduate signal found",
-        "India-based or global-remote location signal"
-      ],
-      "eligibility": "Possible early-career fit based on wording; confirm degree, graduation year and experience requirements.",
-      "early_career_signal": true,
-      "seniority_flag": false,
-      "role_hits": [
-        "software development",
-        "associate software",
-        "software development engineer",
         "sde"
       ],
       "url_domain_verified": true,
