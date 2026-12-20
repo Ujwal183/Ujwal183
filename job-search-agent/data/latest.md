@@ -1,6 +1,6 @@
 # Job Scout — Daily Job Digest
 
-Last scan: 2026-12-19T09:34:43+00:00
+Last scan: 2026-12-20T09:40:54+00:00
 
 Relevant postings found: 6
 
