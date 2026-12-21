@@ -1,25 +1,14 @@
 # Job Scout — Daily Job Digest
 
-Last scan: 2026-12-20T09:40:54+00:00
+Last scan: 2026-12-21T11:04:37+00:00
 
-Relevant postings found: 6
+Relevant postings found: 5
 
 > Only published public career-board feeds are used. Verify eligibility and application status on the employer-hosted posting. Salary/deadline fields are not guessed.
 
 ## Shortlist
 
-### 1. Junior AI Engineer — Trackmind
-
-- Match score: 99%
-- Location: Hyderabad
-- Experience signal: Possible early-career fit based on wording; confirm degree, graduation year and experience requirements.
-- Salary / CTC: Not disclosed
-- Deadline: Not disclosed
-- Skills found: Python, SQL, REST APIs, Pandas, NumPy, Generative AI, HTML, CSS, JavaScript
-- Official job: https://jobs.lever.co/trackmind/ad66c0ec-1ae9-47cb-9d5d-83ae1cb6d200/apply
-- Employer career board: https://jobs.lever.co/trackmind
-
-### 2. Associate SDE — Hevo Data
+### 1. Associate SDE — Hevo Data
 
 - Match score: 82%
 - Location: Bangalore, India
@@ -30,7 +19,7 @@ Relevant postings found: 6
 - Official job: https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe/apply
 - Employer career board: https://jobs.lever.co/hevodata
 
-### 3. QA Automation Engineer — Trackmind
+### 2. QA Automation Engineer — Trackmind
 
 - Match score: 74%
 - Location: Hyderabad
@@ -41,7 +30,7 @@ Relevant postings found: 6
 - Official job: https://jobs.lever.co/trackmind/ec14b2d1-13e6-4fc4-8f20-45e84b572fe5/apply
 - Employer career board: https://jobs.lever.co/trackmind
 
-### 4. SDE I — Hevo Data
+### 3. SDE I — Hevo Data
 
 - Match score: 72%
 - Location: Bangalore, India
@@ -52,7 +41,7 @@ Relevant postings found: 6
 - Official job: https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a/apply
 - Employer career board: https://jobs.lever.co/hevodata
 
-### 5. Jr. QA Automation (API) - Bangalore, India — Zimperium
+### 4. Jr. QA Automation (API) - Bangalore, India — Zimperium
 
 - Match score: 68%
 - Location: Bangalore, India
@@ -63,7 +52,7 @@ Relevant postings found: 6
 - Official job: https://jobs.lever.co/zimperium/aa5febcf-51f0-40c2-81e3-a86ab39fef82/apply
 - Employer career board: https://jobs.lever.co/zimperium
 
-### 6. Java Developer — Lingaro
+### 5. Java Developer — Lingaro
 
 - Match score: 62%
 - Location: India

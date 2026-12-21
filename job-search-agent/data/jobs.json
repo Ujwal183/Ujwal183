@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:40:54+00:00",
+  "generated_at": "2026-12-21T11:04:37+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -60,7 +60,7 @@
       "company": "Lingaro",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 74,
+      "jobs_seen": 73,
       "matches": 1,
       "message": ""
     },
@@ -68,8 +68,8 @@
       "company": "Trackmind",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 9,
-      "matches": 2,
+      "jobs_seen": 8,
+      "matches": 1,
       "message": ""
     },
     {
@@ -106,49 +106,6 @@
     }
   ],
   "jobs": [
-    {
-      "company": "Trackmind",
-      "title": "Junior AI Engineer",
-      "location": "Hyderabad",
-      "description": "We are looking for a Junior AI Engineer with 6 months to 2 years of experience who is passionate about Artificial Intelligence and interested in building practical, real-world AI applications.The candidate should have hands-on experience with Python, AI/ML concepts, data handling, and web technologies. Exposure to Generative AI/LLMs and frontend frameworks will be an added advantage. Develop and implement AI/ML solutions using Python. Support data preparation, preprocessing, model development, testing, and evaluation . Work with Generative AI, LLMs, and AI-based applications . Develop and integrate AI solutions with web applications and frontend interfaces . Work with HTML, CSS, JavaScript , and frontend frameworks such as React or Angular . Integrate and work with REST APIs and databases . Debug, test, and improve AI/ML applications for better performance and reliability. Write clean, maintainable, and well-documented code . Collaborate with the technical team to solve real-world business problems . Learn and work with emerging AI/ML and software development technologies . 6 months – 2 years of relevant experience in AI/ML or software development. Strong knowledge of Python and programming fundamentals. Good understanding of AI/ML concepts , model development, testing, and evaluation. Hands-on experience with NumPy, Pandas, and Scikit-learn . Good knowledge of Data Structures and Problem Solving . Good understanding of HTML, CSS, and JavaScript . Exposure to React or Angular is an added advantage. Good understanding of Generative AI and LLMs is preferred. Knowledge of Prompt Engineering, RAG, or LangChain is an added advantage. Good understanding of REST APIs and SQL/Databases is preferred. Strong communication, logical thinking, and willingness to learn new technologies. Opportunity to work on real-world AI/ML and technology projects . Hands-on exposure to Generative AI, LLMs, and modern AI technologies . Opportunity to work with experienced technical and engineering teams . Continuous learning and professional development opportunities. Exposure to enterprise t",
-      "apply_url": "https://jobs.lever.co/trackmind/ad66c0ec-1ae9-47cb-9d5d-83ae1cb6d200/apply",
-      "job_url": "https://jobs.lever.co/trackmind/ad66c0ec-1ae9-47cb-9d5d-83ae1cb6d200",
-      "careers_url": "https://jobs.lever.co/trackmind",
-      "published_at": "2026-09-15T13:16:32.891000+00:00",
-      "employment_type": "Internship",
-      "provider": "Lever",
-      "source_status": "Official public job-postings API",
-      "salary": "Not disclosed",
-      "deadline": "Not disclosed",
-      "is_remote": false,
-      "match_score": 99,
-      "skills_matched": [
-        "Python",
-        "SQL",
-        "REST APIs",
-        "Pandas",
-        "NumPy",
-        "Generative AI",
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "match_reasons": [
-        "Role aligns with target software/data/AI work",
-        "Skills found: Python, SQL, REST APIs, Pandas, NumPy",
-        "Entry-level / graduate signal found",
-        "India-based or global-remote location signal"
-      ],
-      "eligibility": "Possible early-career fit based on wording; confirm degree, graduation year and experience requirements.",
-      "early_career_signal": true,
-      "seniority_flag": false,
-      "role_hits": [
-        "ai engineer"
-      ],
-      "url_domain_verified": true,
-      "source_company": "Trackmind",
-      "fit_summary": "Rule-based match using role, skills, early-career wording, and location signals."
-    },
     {
       "company": "Hevo Data",
       "title": "Associate SDE",
