@@ -1,8 +1,8 @@
 # Job Scout — Daily Job Digest
 
-Last scan: 2026-12-21T11:04:37+00:00
+Last scan: 2026-12-22T10:40:09+00:00
 
-Relevant postings found: 5
+Relevant postings found: 6
 
 > Only published public career-board feeds are used. Verify eligibility and application status on the employer-hosted posting. Salary/deadline fields are not guessed.
 
@@ -62,6 +62,17 @@ Relevant postings found: 5
 - Skills found: Java, MySQL, Git
 - Official job: https://jobs.lever.co/lingarogroup/853310f4-9cc3-45b7-ac29-cf5a624f3c40/apply
 - Employer career board: https://jobs.lever.co/lingarogroup
+
+### 6. Platform Development Engineer (AI Tools / FDE) — Trackmind
+
+- Match score: 48%
+- Location: Hyderabad
+- Experience signal: Experience eligibility is unclear from the feed; review the full official description.
+- Salary / CTC: Not disclosed
+- Deadline: Not disclosed
+- Skills found: Python, FastAPI, REST APIs, Generative AI, Git, GitHub, JavaScript
+- Official job: https://jobs.lever.co/trackmind/7a898802-88ea-44c6-bbe7-7615daf29b54/apply
+- Employer career board: https://jobs.lever.co/trackmind
 
 ## Source health
 

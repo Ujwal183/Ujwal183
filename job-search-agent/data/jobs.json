@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:04:37+00:00",
+  "generated_at": "2026-12-22T10:40:09+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -60,7 +60,7 @@
       "company": "Lingaro",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 73,
+      "jobs_seen": 75,
       "matches": 1,
       "message": ""
     },
@@ -68,15 +68,15 @@
       "company": "Trackmind",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 8,
-      "matches": 1,
+      "jobs_seen": 11,
+      "matches": 2,
       "message": ""
     },
     {
       "company": "Everbridge",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 19,
+      "jobs_seen": 23,
       "matches": 0,
       "message": ""
     },
@@ -92,7 +92,7 @@
       "company": "Ema",
       "provider": "Ashby",
       "status": "ok",
-      "jobs_seen": 40,
+      "jobs_seen": 38,
       "matches": 0,
       "message": ""
     },
@@ -293,6 +293,44 @@
       ],
       "url_domain_verified": true,
       "source_company": "Lingaro",
+      "fit_summary": "Rule-based match using role, skills, early-career wording, and location signals."
+    },
+    {
+      "company": "Trackmind",
+      "title": "Platform Development Engineer (AI Tools / FDE)",
+      "location": "Hyderabad",
+      "description": "We are looking for a hands-on Platform Development Engineer with experience in software development and AI-powered tools. The candidate will be responsible for building, integrating, and deploying AI-driven applications and automation solutions to solve real-world business problems. Develop and integrate AI-powered applications and platform solutions. Work with Generative AI, LLMs, and AI agents. Build APIs, backend services, and automation workflows. Use AI coding tools to improve development productivity. Develop prototypes and PoCs based on business requirements. Collaborate with stakeholders to understand and implement technical solutions. 2–4 years of experience in software/platform development. Strong programming skills in Python, JavaScript, or TypeScript. Hands-on experience with AI tools such as ChatGPT, Claude, GitHub Copilot, or Cursor. Knowledge of LLMs, Generative AI, and Prompt Engineering. Experience with REST APIs and backend frameworks (FastAPI, Flask, or Node.js). Understanding of databases, Git, Docker, and cloud platforms. Experience with LangChain, LangGraph, or LlamaIndex. Knowledge of RAG, Vector Databases, and AI Agents. Exposure to AWS, Azure, or GCP. Experience with MCP and AI workflow automation. A proactive engineer with strong problem-solving skills, hands-on development experience, and a passion for building practical AI-driven solutions.",
+      "apply_url": "https://jobs.lever.co/trackmind/7a898802-88ea-44c6-bbe7-7615daf29b54/apply",
+      "job_url": "https://jobs.lever.co/trackmind/7a898802-88ea-44c6-bbe7-7615daf29b54",
+      "careers_url": "https://jobs.lever.co/trackmind",
+      "published_at": "2026-12-22T07:48:31.329000+00:00",
+      "employment_type": "Contract",
+      "provider": "Lever",
+      "source_status": "Official public job-postings API",
+      "salary": "Not disclosed",
+      "deadline": "Not disclosed",
+      "is_remote": false,
+      "match_score": 48,
+      "skills_matched": [
+        "Python",
+        "FastAPI",
+        "REST APIs",
+        "Generative AI",
+        "Git",
+        "GitHub",
+        "JavaScript"
+      ],
+      "match_reasons": [
+        "Skills found: Python, FastAPI, REST APIs, Generative AI, Git",
+        "Experience requirement needs manual confirmation",
+        "India-based or global-remote location signal"
+      ],
+      "eligibility": "Experience eligibility is unclear from the feed; review the full official description.",
+      "early_career_signal": false,
+      "seniority_flag": false,
+      "role_hits": [],
+      "url_domain_verified": true,
+      "source_company": "Trackmind",
       "fit_summary": "Rule-based match using role, skills, early-career wording, and location signals."
     }
   ],
