@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:39:16+00:00",
+  "generated_at": "2026-12-28T12:13:57+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -84,7 +84,7 @@
       "company": "FirstWork",
       "provider": "Ashby",
       "status": "ok",
-      "jobs_seen": 12,
+      "jobs_seen": 11,
       "matches": 0,
       "message": ""
     },
