@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:30:21+00:00",
+  "generated_at": "2026-12-30T11:09:04+00:00",
   "status": "ok",
   "profile": {
     "target_roles": [
@@ -60,8 +60,8 @@
       "company": "Lingaro",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 75,
-      "matches": 1,
+      "jobs_seen": 65,
+      "matches": 0,
       "message": ""
     },
     {
@@ -76,7 +76,7 @@
       "company": "Everbridge",
       "provider": "Lever",
       "status": "ok",
-      "jobs_seen": 25,
+      "jobs_seen": 24,
       "matches": 0,
       "message": ""
     },
@@ -216,43 +216,6 @@
       ],
       "url_domain_verified": true,
       "source_company": "Zimperium",
-      "fit_summary": "Rule-based match using role, skills, early-career wording, and location signals."
-    },
-    {
-      "company": "Lingaro",
-      "title": "Java Developer",
-      "location": "India",
-      "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. Server-side development: designing, developing, and maintaining the server-side logic of web applications. Implementing scalable and efficient server-side components and APIs Database management: working with relational and/or NoSQL databases to store and retrieve data efficiently. Designing and optimizing database schemas for performance and scalability API Integration: integrating third-party APIs and web services to enhance application functionality. Developing custom APIs to facilitate communication between front-end and back-end systems Security: implementing security best practices to protect against common web application vulnerabilities. Conducting regular security audits and implement necessary measures Optimization: optimizing server-side code for maximum speed and scalability. Monitoring and troubleshooting performance issues Collaborating with front-end developers, UI/UX designers, and other team members to ensure seamless integration of components Version control: using version control systems (e.g., Git) to manage and track changes to the codebase Testing and debugging: conducting thorough testing of server-side components to identify and fix bugs. Collaborating with QA engineers for comprehensive testing Creating and maintaining clear and comprehensive documentation for back-end systems and APIs Proficiency in Java server-side programming Experience with database systems (e.g., MySQL, PostgreSQL, MongoDB) Proven experience in back-end development and building scalable web applications Familiarity with cloud platforms (e.g., AWS, Azure, GCP) is a plus Strong analytical and problem-solving skills with attention to detail Effective communication ",
-      "apply_url": "https://jobs.lever.co/lingarogroup/853310f4-9cc3-45b7-ac29-cf5a624f3c40/apply",
-      "job_url": "https://jobs.lever.co/lingarogroup/853310f4-9cc3-45b7-ac29-cf5a624f3c40",
-      "careers_url": "https://jobs.lever.co/lingarogroup",
-      "published_at": "2026-06-29T06:00:46.036000+00:00",
-      "employment_type": "Full-time",
-      "provider": "Lever",
-      "source_status": "Official public job-postings API",
-      "salary": "Not disclosed",
-      "deadline": "Not disclosed",
-      "is_remote": true,
-      "match_score": 62,
-      "skills_matched": [
-        "Java",
-        "MySQL",
-        "Git"
-      ],
-      "match_reasons": [
-        "Role aligns with target software/data/AI work",
-        "Skills found: Java, MySQL, Git",
-        "Experience requirement needs manual confirmation",
-        "India-based or global-remote location signal"
-      ],
-      "eligibility": "Experience eligibility is unclear from the feed; review the full official description.",
-      "early_career_signal": false,
-      "seniority_flag": false,
-      "role_hits": [
-        "java developer"
-      ],
-      "url_domain_verified": true,
-      "source_company": "Lingaro",
       "fit_summary": "Rule-based match using role, skills, early-career wording, and location signals."
     },
     {

@@ -1,8 +1,8 @@
 # Job Scout — Daily Job Digest
 
-Last scan: 2026-12-29T11:30:21+00:00
+Last scan: 2026-12-30T11:09:04+00:00
 
-Relevant postings found: 5
+Relevant postings found: 4
 
 > Only published public career-board feeds are used. Verify eligibility and application status on the employer-hosted posting. Salary/deadline fields are not guessed.
 
@@ -41,18 +41,7 @@ Relevant postings found: 5
 - Official job: https://jobs.lever.co/zimperium/aa5febcf-51f0-40c2-81e3-a86ab39fef82/apply
 - Employer career board: https://jobs.lever.co/zimperium
 
-### 4. Java Developer — Lingaro
-
-- Match score: 62%
-- Location: India
-- Experience signal: Experience eligibility is unclear from the feed; review the full official description.
-- Salary / CTC: Not disclosed
-- Deadline: Not disclosed
-- Skills found: Java, MySQL, Git
-- Official job: https://jobs.lever.co/lingarogroup/853310f4-9cc3-45b7-ac29-cf5a624f3c40/apply
-- Employer career board: https://jobs.lever.co/lingarogroup
-
-### 5. Platform Development Engineer (AI Tools / FDE) — Trackmind
+### 4. Platform Development Engineer (AI Tools / FDE) — Trackmind
 
 - Match score: 48%
 - Location: Hyderabad
